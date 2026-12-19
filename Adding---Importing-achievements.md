@@ -1,6 +1,6 @@
 # Adding achievements (from real site)
 
-1. Open "appsettings.json".
+1. Open `LAHEE.json`.
 2. Set "WebApiKey" to the Web API Key found on https://retroachievements.org/settings, as well as "Username" and
    "Password" to your real RetroAchievements account.
 3. Restart LAHEE.
