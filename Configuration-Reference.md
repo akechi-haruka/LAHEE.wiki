@@ -1,7 +1,7 @@
-## Config
-
 To not have your changes overwritten on updates, you can create a copy of `LAHEE.json` named
 `LAHEE.local.json` and make your changes there.
+
+## Config
 
 * WebPort: the TCP port LAHEE runs under. If changed, emulator config or hexedits need to be adjusted.
 * AutoSessionOnSingleUser: if only one user exists, LAHEE completely ignores authentication, and always logs the only
