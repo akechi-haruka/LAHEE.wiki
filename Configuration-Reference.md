@@ -12,8 +12,8 @@ To not have your changes overwritten on updates, you can create a copy of `LAHEE
 * PresenceHistoryLimit: The maximum number of presence (gameplay status) entries LAHEE should save. -1 for no limit.
   Might be cool to look back on the past, but set to a low number if you don't care or your save data becomes too big.
 * AutoOpenBrowser: Opens your default browser with the web UI when LAHEE is started.
-* RAFetch: Settings for downloading/fetching data from the official site, see "Adding achievements (from real site) -
-  via LAHEE console"
+* RAFetch: Settings for downloading/fetching data from the official site, see [Adding achievements (from real site) -
+  via LAHEE console](https://github.com/akechi-haruka/LAHEE/wiki/Adding-or-Importing-achievements#add-via-lahee-console)
     * AutoUpdateCodeNotes: Automatically updates code notes for the achievement code viewer when needed.
     * CheckSetRevisions: Checks and notifies for any data mismatch against the official server (new achievements, etc.)
   * SetRevisionCheckIncludeUnofficial: Whether to include "unofficial" achievements in the revision check.
