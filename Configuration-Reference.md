@@ -23,7 +23,7 @@ To not have your changes overwritten on updates, you can create a copy of `LAHEE
 
 ## Capture Triggers
 
-To define events (like screenshots or messages to OBS), define entries in appsettings.json under "Capture" as follows:
+To define events (like screenshots or messages to OBS), define entries in the "Capture" section as follows:
 
 `{
 "Trigger": string,
