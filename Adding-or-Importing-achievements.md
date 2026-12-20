@@ -25,7 +25,7 @@ Afterwards, you will have a button on the game specific page to copy the set to 
 From LAHEE 1.11 and above, you can use RAIntegration / "RetroAchievements Development" to create and modify achievements
 directly in LAHEE via the Upload/Promote/Demote buttons.
 
-Make sure you have [patched RA_Integration.dll](#ra_integrationdll).
+Make sure you have [patched RA_Integration.dll](https://github.com/akechi-haruka/LAHEE/wiki/Emulator-Setup#ra_integrationdll).
 
 # edit via Browser
 
