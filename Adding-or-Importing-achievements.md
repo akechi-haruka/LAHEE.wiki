@@ -20,20 +20,20 @@ Install this userscript: https://raw.githubusercontent.com/akechi-haruka/LAHEE/r
 Afterwards, you will have a button on the game specific page to copy the set to LAHEE.
 ![https://github.com/akechi-haruka/LAHEE/blob/master/Readme/screenshot_userscript.png](https://github.com/akechi-haruka/LAHEE/blob/master/Readme/screenshot_userscript.png)
 
-## add custom achievements via RAIntegration
+# add custom achievements via RAIntegration
 
 From LAHEE 1.11 and above, you can use RAIntegration / "RetroAchievements Development" to create and modify achievements
 directly in LAHEE via the Upload/Promote/Demote buttons.
 
 Make sure you have [patched RA_Integration.dll](#ra_integrationdll).
 
-## edit via Browser
+# edit via Browser
 
 From LAHEE 2.6 and above, you can edit achievements directly on the Web Viewer (http://localhost:8000/Web/), by selecting an achievement, clicking "View Code" and then "Edit".
 
 ![https://github.com/akechi-haruka/LAHEE/blob/master/Readme/screenshot5.png](https://github.com/akechi-haruka/LAHEE/blob/master/Readme/screenshot5.png)
 
-## add achievements (externally / manually / custom)
+# add achievements (externally / manually / custom)
 
 Achievement definitions must be placed in `<root>\<Data>\<gameid>-<optional_label>.<extension>`
 
